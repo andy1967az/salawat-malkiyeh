@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - 'Salawat_Malkiyeh_Android_Vo.2.zip'
+      - 'Salawat_Malkiyeh_Android_Vo.4.zip'
       - '.github/workflows/build-apk.yml'
 
 jobs:
