@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - 'Salawat_Malkiyeh_Android_Vo.4.zip'
+      - 'Salawat_Malkiyeh_Android_v0.4.zip'
       - '.github/workflows/build-apk.yml'
 
 jobs:
@@ -31,7 +31,7 @@ jobs:
 
       - name: Extract Android project
         run: |
-          unzip -q Salawat_Malkiyeh_Android_V0.2.zip -d extracted
+          unzip -q Salawat_Malkiyeh_Android_v0.2.zip -d extracted
 
       - name: Build APK
         run: |
