@@ -31,7 +31,7 @@ jobs:
 
       - name: Extract Android project
         run: |
-          unzip -q Salawat_Malkiyeh_Android_v0.2.zip -d extracted
+          unzip -q Salawat_Malkiyeh_Android_v0.4.zip -d extracted
 
       - name: Build APK
         run: |
