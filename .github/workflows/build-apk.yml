@@ -26,8 +26,9 @@ jobs:
           java-version: '17'
 
       - name: Set up Android SDK
-        uses: android-actions/setup-android@v3
-
+        uses: android-actions/setup-android@v4
+        with:
+          packages:'platform-tools'          
       - name: Extract project ZIP
         run: |
           unzip -q Salawat_Malkiyeh_Android_v0.5.zip -d extracted
